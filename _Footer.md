@@ -1,1 +1,1 @@
-Wiki
+[my wiki page at github](https://KoluMnIN.github.io)
