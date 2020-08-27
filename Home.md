@@ -1,1 +1,1 @@
-#[Welcome to the kolumnin.github.io wiki!](https://github.com/kolumnin/kolumnin)
+#[Welcome to the kolumnin.github.io wiki!](https://en.m.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Main+Page)
