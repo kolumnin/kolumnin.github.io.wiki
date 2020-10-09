@@ -1,1 +1,1 @@
-[Wiki](https://github.com/kolumnin/kolumnin.github.io.wiki.git)(https://en.wikipedia.org/wiki/Main_Page)
+[Wiki](https://en.wikipedia.org/wiki/Main_Page)
