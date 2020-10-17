@@ -1,4 +1,4 @@
-Secrecy[Secrecy](https://sites.google.com/site/DefenceUnited/) is useful to protect a line of thought or direction till it is confirmed to be safe for the public to absorb or apply. More than that secrecy is harmful. 
+[Secrecy](https://sites.google.com/site/DefenceUnited/) is useful to protect a line of thought or direction till it is confirmed to be safe for the public to absorb or apply. More than that secrecy is harmful. 
 
 Secrecy in individuals destroys families, secrecy in families destroys communities and secrecy in communities can destroy a nation. Nations' secrecy ofcourse destroys global unity. 
 
