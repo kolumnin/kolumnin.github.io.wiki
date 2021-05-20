@@ -1,1 +1,0 @@
-[User: KoluMnIN](https://commons.m.wikimedia.org/wiki/User:KoluMnIN)
